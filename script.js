@@ -340,35 +340,16 @@ document.getElementById("checkoutBtn").addEventListener("click", () => {
 // ==================================================
 
 document.getElementById("themeToggle").addEventListener("click", () => document.body.classList.toggle("light"));
-
-
 const logo = document.getElementById("logos");
 
-logo.style.transition = "opacity 0.3s ease";
-
 document.getElementById("themeToggle").addEventListener("click", () => {
-
-    const nuevaImagen = document.body.classList.contains("light")
-        ? "logos/Logotipo UH negro geométrico.png"
-        : "logos/Logotipo uh blanco y dinámico.png";
-
-    logo.style.opacity = "0";
-
-    setTimeout(() => {
-        logo.src = nuevaImagen;
-
-        logo.onload = () => {
-            logo.style.opacity = "1";
-        };
-
-        logo.onerror = () => {
-            console.error("No se pudo encontrar la imagen:", nuevaImagen);
-            logo.style.opacity = "1";
-        };
-
-    }, 300);
-
+    if (document.body.classList.contains("light")) {
+        logo.src = "logos/Logotipo UH negro geométrico.png";
+    } else {
+        logo.src = "logos/Logotipo uh blanco y dinámico.png";
+    }
 });
+
 
 
 
