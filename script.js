@@ -346,7 +346,7 @@ document.getElementById("themeToggle").addEventListener("click", () => {
     if (document.body.classList.contains("light")) {
         logo.src = "logos/Logotipo UH negro geométrico.png";
     } else {
-        logo.src = "logos/Logotipo uh blanco y dinámico.png";
+        logo.src = "logos/Logotipo UH blanco y dinámico.png";
     }
 });
 
